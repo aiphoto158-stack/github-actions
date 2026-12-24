@@ -1,0 +1,24 @@
+
+name: Multiple Jobs Workflow
+
+on: push
+
+jobs:
+
+  first-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: First Job
+        run: echo "Hello Aniket! This is First Job"
+
+  second-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Second Job
+        run: echo "This is Second Job"
+
+  third-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Third Job
+        run: echo "This is Third Job"
