@@ -1,3 +1,4 @@
+
 name: Validate Files
 
 on: push
@@ -10,8 +11,16 @@ jobs:
       - name: Get Repository Code
         uses: actions/checkout@v4
 
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
       - name: Validate HTML File
         run: test -f index.html
 
       - name: Validate JS File
         run: test -f script.js
+
+      - name: Check JavaScript Syntax
+        run: node --check script.js
