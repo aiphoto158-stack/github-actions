@@ -1,12 +1,14 @@
 
-function showMessage() {
-    alert("Hello Aniket! GitHub Actions CI/CD Practice Started");
-}
+const appName = "GitHub Actions";
+const studentName = "Aniket";
 
-function addNumbers(a, b) {
-    return a + b;
-}
-
+console.log("================================");
 console.log("GitHub Actions Practice Started");
+console.log("================================");
 
-console.log("Addition Result:", addNumbers(10, 20));
+console.log("Application:", appName);
+console.log("Student:", studentName);
+
+console.log("JavaScript Syntax Check Passed");
+
+console.log("Workflow Practice Completed");
