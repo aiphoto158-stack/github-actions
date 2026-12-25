@@ -1,7 +1,10 @@
-
 name: Multiple Jobs Workflow
 
-on: push
+on:
+  workflow_run:
+    workflows: [first workflow]
+    types:
+      - completed
 
 jobs:
 
@@ -12,12 +15,14 @@ jobs:
         run: echo "Hello Aniket! This is First Job"
 
   second-job:
+    needs: first-job
     runs-on: ubuntu-latest
     steps:
       - name: Second Job
         run: echo "This is Second Job"
 
   third-job:
+    needs: second-job
     runs-on: ubuntu-latest
     steps:
       - name: Third Job
